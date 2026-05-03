@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #5f9c8d, #8cc0a8);
+    color: white;
+    text-align: center;
+}
+
+.container {
+    padding: 20px;
+    margin-top: 50px;
+}
+
+/* Profile Image */
+.profile {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 20px;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    border-radius: 25px;
+    background: #2f80ed;
+    color: white;
+    text-decoration: none;
+}
+
+/* Gallery */
+.gallery {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.photo {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.github {
+    background: #333;
+}
+
+.github:hover {
+    background: #000;
+}
+
+.linkedin {
+    background: #2f80ed;
+}
+
+.linkedin:hover {
+    background: #1c5ecf;
+}
